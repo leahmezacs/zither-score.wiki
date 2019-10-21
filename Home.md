@@ -4,7 +4,6 @@
 * Scrum Master: Leah Meza
 * Product Owner: Jessica Chu
 * Our developers: Mengting Xia, Yu Ting Yang, Xiaoyan Zhang
-> This wiki will be updated to reflect our project as a whole as the week comes.
 ### Contact Info:
 * Jessica Chu - jchu0398@gmail.com
 * Xiaoyan Zhang - yannis.zxy@gmail.com
@@ -16,6 +15,7 @@
 * _Thursdays 1:00-1:45_ Group Meetings
 * _Sundays_ Prepare for status meeting. Finish any hw due that week. 
 * _Mondays or Wednesdays_ Pull Requests will be approved or commented on. Status Meetings.
+### [Project Board](https://github.com/users/leahmezacs/projects/1)
 # Links
 ### Our individual Github Repos: 
 * [Mengting Xia](https://github.com/MXia000/zither-score)
