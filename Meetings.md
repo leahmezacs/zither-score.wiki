@@ -1,3 +1,15 @@
+# [10.24.19] Meeting #3
+* Revert back to previous commit while the master repo is being fixed
+* **amplify**
+    * We need to figure out how to get the database set up for everyone
+* Score editing wireframe
+    * Specifying which buttons to put in this window
+    * One scroll bar to scroll through
+* Make scores public in library page
+* Future plans: collaboration?
+
+* Status meeting #3: Discussing our wireframe in detail
+---
 # [10.17.19] Meeting #2
 * Briefly went over the basics of [numbered music notation](https://en.wikipedia.org/wiki/Numbered_musical_notation)
 * Put user stories into issues 
