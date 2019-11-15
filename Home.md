@@ -24,6 +24,6 @@
 * [Leah Meza](https://github.com/leahmezacs/forked-zither)
 * [Yu Ting Yang](https://github.com/uting98/zither-score)
 ### Slack 
-[Join our Slack Channel!](https://join.slack.com/t/zither-score/shared_invite/enQtNzc4MzY4MzIxMzk0LWMwYTQ0NGIyZDQ4Yjk0ZjZmNzM4MTdmYTM5NDlmMDAwYmY2ZGU2MDBiOWQ5N2VkOTFiMTdmNDM0ZWFjOTVhNGE)
+[Join our Slack channel!](https://join.slack.com/t/zither-score/shared_invite/enQtNzc4MzY4MzIxMzk0LWMwYTQ0NGIyZDQ4Yjk0ZjZmNzM4MTdmYTM5NDlmMDAwYmY2ZGU2MDBiOWQ5N2VkOTFiMTdmNDM0ZWFjOTVhNGE)
 ### Google Doc Folder
-[Homework Folder](https://drive.google.com/drive/folders/1xg0z-IfqsjpMdMgI8QSQR5nJPwqbzgAf?usp=sharing)
+[Documentation](https://drive.google.com/drive/folders/1xg0z-IfqsjpMdMgI8QSQR5nJPwqbzgAf?usp=sharing)
