@@ -1,3 +1,37 @@
+# [11.14.19] Meeting #6
+* EditScore.js
+  * changing the input
+  * hover for + to see symbol
+  * `<div>` on top and bottom
+  * max of 32 bars (may change if needed to fit page)
+    * 4 bars on each row
+**This week: Important Tasks**
+1. Tests
+2. Database, discover, search results
+3. EditScore: input (changing entire structure)
+4. EditScore: symbols (popup)
+---
+# [11.07.19] Meeting #5
+* EditScore.js
+* **GraphQL schema** 
+    Note {
+        number,
+        dot,
+        doubleDot,
+        line,
+        doubleLine,
+        curve,
+        position
+    }
+* Time signature: 4/4
+* .modal when user clicks 'Create new score'
+   - Title
+   - Public/Private
+* Hidden divs for input (color differentiable?)
+* Max of 2 dots above *or* below (cannot be above and below)
+* Max of double underlines
+* Side nav-bar for Library.js
+---
 # [10.31.19] Meeting #4
 * jsPDF - Client-side JavaScript PDF generator
 ---
