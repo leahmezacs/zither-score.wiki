@@ -7,4 +7,3 @@
 #### [Javelin Board](https://github.com/leahmezacs/zither-score/wiki/Javelin-Board)
 #### [Personas](https://github.com/leahmezacs/zither-score/wiki/Personas)
 #### [User Stories](https://github.com/leahmezacs/zither-score/wiki/User-Stories)
-#### [Keeping Track](https://github.com/leahmezacs/zither-score/wiki/Keeping-Track-with-the-User-Stories)
