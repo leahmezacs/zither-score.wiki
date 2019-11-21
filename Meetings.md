@@ -1,3 +1,38 @@
+# [11.21.19] Meeting #7
+### Priority
+1. **Discover and search page (Yu Ting)**
+2. **Merge pull request: Syncing to database (Autosave / save to cookie | Validation) (Mengting)** 
+3. **Fixing input box position (Jessica/Xiaoyan)**
+4. Printing using jsPDF (Leah) : Library / Score (limit to 50 scores ... 8 rows/lines per page) / View
+5. 
+
+* Integration tests (Leah)
+
+### Components
+* SingleScoreInput : for one bar
+- 2 maps
+* SingleLineScoreInput : for the whole row (4 bars in a row/line)
+* ScoreInput : everything else (such as 'Save' and adding a line)
+
+### Tests
+* Modal
+* Library
+* HomePage
+* Setting
+* NavBar
+
+#### For later...
+* Bugs
+* Settings.js
+* EditScore.js
+  - Removing a line 
+* User documentation
+* What to remove:
+  - Notification button from NavBar
+  - Subscription
+  - Note: Some features must be removed because of limited open source information
+* Change name / status (?)
+---
 # [11.14.19] Meeting #6
 * EditScore.js
   * changing the input
