@@ -4,7 +4,6 @@
 2. **Merge pull request: Syncing to database (Autosave / save to cookie | Validation) (Mengting)** 
 3. **Fixing input box position (Jessica/Xiaoyan)**
 4. Printing using jsPDF (Leah) : Library / Score (limit to 50 scores ... 8 rows/lines per page) / View
-5. 
 
 * Integration tests (Leah)
 
