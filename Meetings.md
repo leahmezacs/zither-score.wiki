@@ -22,6 +22,7 @@
 
 #### For later...
 * Bugs
+* User: Admin
 * Settings.js
 * EditScore.js
   - Removing a line 
