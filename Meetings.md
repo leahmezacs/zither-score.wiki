@@ -1,3 +1,6 @@
+# [12.02.19] Meeting #8
+[What's left?](https://docs.google.com/document/d/11mi4-iU12zHTE_4ingzercD2Qdv4smuS8dEqA9TszNc/edit?usp=sharing)
+---
 # [11.21.19] Meeting #7
 ### Priority
 1. **Discover and search page (Yu Ting)**
